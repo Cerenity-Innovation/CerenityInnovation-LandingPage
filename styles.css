@@ -230,27 +230,27 @@ a:hover { color: #AE8270; }
   font-size: 15px; line-height: 1.65; color: #524C42;
 }
 
+/* Closing note: read-only statement, Google Limited Use statement, privacy link */
 .data-footnote {
   margin-top: 64px;
-  font-size: 14px; line-height: 1.7; color: #78715F;
+  background: #F2F1EE; border-radius: 4px; padding: 26px 30px;
+  font-size: 13px; line-height: 1.7; color: #6E665A;
 }
+.data-footnote p + p { margin-top: 8px; }
+.data-footnote strong { font-weight: 600; color: #524C42; }
 .data-footnote a {
   color: #8E6656; text-decoration: underline; text-underline-offset: 3px;
   text-decoration-color: rgba(174, 130, 112, .45);
 }
 .data-footnote a:hover { color: #AE8270; }
-.data-footnote-sep {
-  display: inline-block; width: 18px; height: 1px; margin: 0 12px;
-  vertical-align: middle; background: rgba(174, 130, 112, .6);
+.data-footnote .data-footnote-note { font-size: 12px; color: #8A8273; }
+.data-footnote .data-footnote-link {
+  margin-top: 14px;
+  font-size: 12px; letter-spacing: .16em; text-transform: uppercase; color: #8E6656;
 }
-
-.data-limited-use {
-  margin-top: 14px; max-width: 72ch;
-  font-size: 12px; line-height: 1.6; color: #8A8273;
-}
-.data-limited-use a {
-  color: inherit; text-decoration: underline; text-underline-offset: 2px;
-  text-decoration-color: rgba(138, 130, 115, .5);
+.data-footnote-link a {
+  text-decoration: none; padding-bottom: 2px;
+  border-bottom: 1px solid rgba(174, 130, 112, .45);
 }
 
 @media (max-width: 1080px) {
@@ -261,9 +261,7 @@ a:hover { color: #AE8270; }
   .data-sources-head { margin-bottom: 48px; }
   .data-grid { grid-template-columns: 1fr; }
   .data-card { padding-bottom: 40px; }
-  .data-footnote { margin-top: 16px; }
-  .data-footnote-sep { display: none; }
-  .data-footnote a { display: table; margin-top: 10px; }
+  .data-footnote { margin-top: 16px; padding: 22px 22px; }
 }
 
 /* ---------- Legal pages (privacy / terms / disclaimer) ---------- */
