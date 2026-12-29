@@ -37,7 +37,7 @@
     <div style="position: relative; max-width: 1120px; margin: 0 auto; width: 100%;">
       <div style="font-size: 12px; letter-spacing: .42em; text-transform: uppercase; color: #AE8270; margin-bottom: 34px;">Legal · TIDEYA App</div>
       <h1 style="font-family: 'Newsreader', serif; font-weight: 300; font-size: clamp(42px, 6vw, 88px); line-height: 1.03; letter-spacing: -.02em; text-wrap: balance;">Privacy Policy</h1>
-      <p style="margin-top: 30px; font-size: 15px; line-height: 1.6; color: rgba(239,235,225,.66);">Effective October 31, 2026 · Last updated November 9, 2026</p>
+      <p style="margin-top: 30px; font-size: 15px; line-height: 1.6; color: rgba(239,235,225,.66);">Effective October 31, 2026 · Last updated December 26, 2026</p>
     </div>
   </header>
 
@@ -71,13 +71,10 @@
       <p>With your authorisation, we may access and process physiological and wellness information from compatible devices and connected services, such as Apple Health (HealthKit) on iPhone and Health Connect on Android (&quot;health platforms&quot;). TIDEYA only reads this information; it does not write to your health platform.</p>
       <p>Depending on the integrations you enable and the permissions you grant, this may include:</p>
       <ul>
-        <li>Heart rate, resting heart rate, and walking heart rate average.</li>
-        <li>Heart rate variability.</li>
-        <li>Respiratory rate and blood oxygen saturation.</li>
+        <li>Resting heart rate and heart rate variability.</li>
         <li>Sleep duration and sleep patterns.</li>
-        <li>Steps, distance, flights climbed, exercise time, and energy burned.</li>
+        <li>Steps and exercise time.</li>
         <li>Workouts and other exercise-related information.</li>
-        <li>Weight, body fat percentage, and body mass index.</li>
         <li>Other wellness measurements supported by connected devices and specifically disclosed when access is requested.</li>
       </ul>
       <p>We use such information to establish personal baselines, estimate energy capacity, identify patterns and changes over time, generate personalised wellness insights, and, where permitted and consented to, improve Cerenity&#x27;s shared AI models.</p>
@@ -96,32 +93,24 @@
       <p>We will seek to access only calendar information reasonably necessary for the relevant Cerenity functionality.</p>
       <p>Section 13 lists the specific Google Calendar information we access and explains how we use, store, share, and delete it.</p>
       <h3>2.4 Location and Environmental Information</h3>
-      <p>Where you authorise location access or provide location information manually, we may process location information to obtain relevant environmental context.</p>
-      <p>This may be used to identify factors such as:</p>
-      <ul>
-        <li>Weather conditions.</li>
-        <li>Temperature.</li>
-        <li>Environmental changes.</li>
-        <li>Other location-dependent conditions relevant to your wellness insights.</li>
-      </ul>
-      <p>The precision and frequency of location processing will depend on the permissions you provide and the features you use.</p>
-      <p>To get your local weather, we send your location coordinates to our weather provider, OpenWeather. Turning Location off in TIDEYA deletes the coordinates we have stored and stops these requests.</p>
+      <p>With your permission, TIDEYA uses your location to add local weather to your daily energy predictions. We do not use it for anything else.</p>
+      <p>TIDEYA rounds your location to about 1 kilometre before saving it. To get your local weather, such as conditions, temperature, and air pressure, we send the rounded coordinates to our weather provider, OpenWeather. We save each day&#x27;s weather together with the name of the place OpenWeather returns for it.</p>
+      <p>You can turn off location access at any time in your device settings. TIDEYA can then no longer read your location, but it may continue to use the last location it saved to get local weather. You can ask us to delete your saved location information, which also stops these requests, by contacting <a href="mailto:info@cerenityinnovation.com">info@cerenityinnovation.com</a>.</p>
       <h3>2.5 User-Provided Information</h3>
       <p>We may process information that you voluntarily provide, including:</p>
       <ul>
         <li>Wellness preferences.</li>
         <li>Daily check-ins.</li>
         <li>Self-reported energy levels.</li>
-        <li>Self-reported stress levels.</li>
+        <li>Self-reported mood.</li>
         <li>Feedback and bug reports.</li>
         <li>Responses to prompts or questionnaires, such as your daily rhythm, personality, and goals, and any identity tags or struggles you choose to share.</li>
-        <li>Messages you send to TIDEYA, where a feature lets you do so.</li>
         <li>Other information you submit through the Services.</li>
       </ul>
       <p>Please avoid providing information that is not reasonably necessary for the functionality you are using.</p>
       <h3>2.6 Birth Information</h3>
-      <p>We ask for your date of birth and, if you know them, your time and place of birth.</p>
-      <p>We use your date of birth to confirm that you meet the minimum age described in Section 11, and your birth information to personalise your daily advice. You can change or remove your birth time and place in the You tab.</p>
+      <p>We ask for your date of birth and, if you know it, your time of birth. We also store the time zone used to interpret your time of birth, which is taken from your device.</p>
+      <p>We use your date of birth to confirm that you meet the minimum age described in Section 11, and your birth information to personalise your daily advice. You can change your date of birth, and change or remove your time of birth, in the You tab.</p>
       <h3>2.7 Usage and Technical Information</h3>
       <p>We may collect limited technical information necessary to operate, secure, evaluate, and troubleshoot the Services.</p>
       <p>This may include:</p>
@@ -145,6 +134,7 @@
         <li>Predicted changes in energy or wellness.</li>
         <li>Relationships among schedules, activities, environmental factors, and wellness indicators.</li>
         <li>Signals calculated from your birth information.</li>
+        <li>Scores calculated from your questionnaire answers, including tendencies toward worry and low mood. These are not a diagnosis of any condition.</li>
         <li>Personalised recommendations.</li>
         <li>AI-generated wellness messages.</li>
         <li>Model confidence or similar analytical indicators.</li>
@@ -187,13 +177,14 @@
       <p>These inferences may be inaccurate and should not be treated as medical conclusions.</p>
       <p>Where personal information is transmitted to an external AI provider, Cerenity will clearly disclose the relevant sharing and obtain explicit permission where required by applicable law or platform requirements.</p>
       <h3>OpenAI</h3>
-      <p>TIDEYA uses third-party AI language models provided by OpenAI, together with our own algorithms, to write your daily advice, insights, and recommendations. We send information to OpenAI only if you allow AI processing. TIDEYA asks you during setup, and you can change your answer at any time in the You tab. If you do not allow it, TIDEYA writes your advice without sending anything to OpenAI.</p>
-      <p>What we send is a summary for the day, without your name, email address, or account details. Depending on what you have connected, it can include:</p>
+      <p>TIDEYA uses third-party AI language models provided by OpenAI, together with our own algorithms, to write your daily advice, insights, and recommendations. We send information to OpenAI only if you allow AI processing. TIDEYA asks you during setup, and you can change your answer at any time in the You tab. If you do not allow it, TIDEYA uses simpler, pre-written advice and summaries, and sends nothing to OpenAI.</p>
+      <p>What we send is a short summary in words, without your name, email address, or account details. Depending on what you have connected, it can include:</p>
       <ul>
         <li>General levels describing your energy today, your overnight recovery, how your energy is likely to arrive through the day, and your recent trend. These are derived from your health platform, calendar, and check-in information.</li>
         <li>Signals calculated from your birth information.</li>
-        <li>Where a feature lets you send messages to TIDEYA, your messages and context such as your recent sleep, heart rate variability, mood check-ins, goals, and any identity tags or struggles you chose to share.</li>
+        <li>For your weekly summary, how your energy, mood, sleep, steps, and calendar over recent days compare with your usual.</li>
       </ul>
+      <p>We do not send your health readings, such as your heart rate variability or sleep times, or the details of your calendar events.</p>
       <p>We take measures to minimise the risk of identification, but de-identified information may not be entirely anonymous. OpenAI is contractually prohibited from using information shared by TIDEYA to train or improve its models.</p>
       <p>Unless separately disclosed and expressly authorised, third-party providers acting for Cerenity are not permitted to use Cerenity users&#x27; personal wellness information to independently train their own unrelated general-purpose AI models.</p>
       <p>Google Calendar data and other Google user data, including information derived from them, are never provided to a third-party AI provider to train or improve that provider&#x27;s models or any other generalised AI model. Section 13.4 describes the limited summaries sent to OpenAI, with your permission, to generate your own insights.</p>
@@ -218,7 +209,7 @@
         <li>Physiological and wellness information.</li>
         <li>Sleep and activity information.</li>
         <li>Self-reported wellness information.</li>
-        <li>Energy and stress check-ins.</li>
+        <li>Energy and mood check-ins.</li>
         <li>Environmental context.</li>
         <li>Interaction and usage information.</li>
         <li>AI-generated predictions and insights, except those produced using Google user data.</li>
@@ -404,14 +395,14 @@ Google Workspace API User Data and Developer Policy: <a href="https://developers
         <li>Where necessary for security purposes or to comply with applicable law.</li>
         <li>In a merger, acquisition, or sale of assets, with your explicit prior consent.</li>
       </ul>
-      <p>If you allow AI processing, TIDEYA sends OpenAI a short summary so that it can write your daily advice and chat replies. That summary can include the number of events on your calendar that day and general energy levels influenced by your calendar, such as how your energy is likely to arrive through the day. It does not include event titles, descriptions, locations, attendee details, or event times.</p>
+      <p>If you allow AI processing, TIDEYA sends OpenAI a short summary so that it can write your daily advice and weekly summary. That summary can include, in words, how full your recent days were compared with your usual, and general energy levels influenced by your calendar, such as how your energy is likely to arrive through the day. It does not include event titles, descriptions, locations, attendee details, or event times.</p>
       <p>OpenAI is not permitted to use this information to train its models. If you do not allow AI processing, no information derived from Google user data is sent to OpenAI.</p>
       <h3>13.5 Retention and Deletion</h3>
       <p>We keep Google Calendar information while your account is active.</p>
       <p>Disconnecting Google Calendar in TIDEYA asks Google to revoke TIDEYA&#x27;s access, deletes our stored tokens and calendar selection, and stops new collection. Calendar information already synced stays in your account, and can continue to inform your history and personal baselines, until you delete your account or ask us to delete it.</p>
       <p>You can also remove TIDEYA&#x27;s access at any time from your Google Account: <a href="https://myaccount.google.com/permissions">https://myaccount.google.com/permissions</a></p>
       <p>Turning off the &quot;Use event titles&quot; setting deletes the event titles, descriptions, and locations we have stored.</p>
-      <p>To delete your synced calendar information without deleting your account, contact <a href="mailto:info@cerenityinnovation.com.">info@cerenityinnovation.com.</a></p>
+      <p>To delete your synced calendar information without deleting your account, contact <a href="mailto:info@cerenityinnovation.com">info@cerenityinnovation.com</a>.</p>
       <p>Deleting your account asks Google to revoke TIDEYA&#x27;s access and deletes the Google Calendar information associated with your account. Copies in routine backups may persist for a limited period until they expire.</p>
       <h2 id="s14">14. Changes to This Privacy Policy</h2>
       <p>We may revise this Privacy Policy to reflect changes in:</p>
@@ -442,7 +433,7 @@ Website: <a href="https://cerenityinnovation.com/">https://cerenityinnovation.co
     <div style="max-width: 1120px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 20px; border-top: 1px solid rgba(239,235,225,.14); padding-top: 30px; font-size: 13px; color: rgba(239,235,225,.5);">
       <a href="index.html"><img src="assets/logo-light.png" alt="Cerenity Innovation" style="height: 46px; display: block;"></a>
       <div class="footer-meta">
-        <nav class="footer-legal" aria-label="Legal"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="disclaimer.html">Disclaimer</a></nav>
+        <nav class="footer-legal" aria-label="Legal"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="disclaimer.html">Disclaimer</a><a href="support.html">Support</a></nav>
         <span>© 2026 Cerenity Innovation. The human-centered layer for AI.</span>
       </div>
     </div>
